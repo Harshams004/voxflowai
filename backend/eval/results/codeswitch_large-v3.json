@@ -1,0 +1,102 @@
+{
+ "hi": {
+  "base_cer": 0.73,
+  "refined_cer": 0.22,
+  "en_words_base": 0,
+  "en_words_refined": 3,
+  "replaced": 3,
+  "refined": "आज मेरी meeting है, please प्रोजेक्ट की report भेज दीजिये।",
+  "plain_false_insertions": 1,
+  "plain_text_after": "कल मेरी ओफिस में बैठक है इसलिए कृपया मुझे report भेज दीजिए"
+ },
+ "kn": {
+  "base_cer": 0.84,
+  "refined_cer": 0.68,
+  "en_words_base": 0,
+  "en_words_refined": 1,
+  "replaced": 1,
+  "refined": "ನಾರ್ಲೆ ನಂದ ಮಿಟಿಂಗಿದೆ, ಪ್ಲಿಸ್ ಪ್ರೋಜಿಕ್ report ಕಲುಹಿಸಿ.",
+  "plain_false_insertions": 0,
+  "plain_text_after": "ನಾಳೆ ನನಗೆ ಕಚ್ಚೇರಿಯಲ್ಲಿ ಸಭೇಯದೆ ದೇವಿಟ್ಟು ನನಗೆ ವರದಿಯನ್ನು ಕಳುಹಿಸಿ."
+ },
+ "ta": {
+  "base_cer": 0.57,
+  "refined_cer": 0.28,
+  "en_words_base": 0,
+  "en_words_refined": 2,
+  "replaced": 2,
+  "refined": "நாளை என்னுடிய மீட்டிங் இருக்கிறது, பிள்ளீஸ் project report அனுப்புங்கள்.",
+  "plain_false_insertions": 0,
+  "plain_text_after": "நாளே எனக்கு அலவலகத்தில் கூட்டம் இருக்கிறது. தயவு செய்து எனக்கு அரிக்கையை அனுப்புங்கள்."
+ },
+ "te": {
+  "base_cer": 0.76,
+  "refined_cer": 0.0,
+  "en_words_base": 0,
+  "en_words_refined": 4,
+  "replaced": 4,
+  "refined": "రేపు నా meeting ఉంది please project report పంపండి",
+  "plain_false_insertions": 1,
+  "plain_text_after": "రేపు నాకు office లో సమావేసం ఉంది దైచేసి నాకు నివేదిక పంపండి"
+ },
+ "bn": {
+  "base_cer": 0.68,
+  "refined_cer": 0.05,
+  "en_words_base": 0,
+  "en_words_refined": 4,
+  "replaced": 4,
+  "refined": "আগামিকান আমার meeting আছে please project report পাঠে দিন।",
+  "plain_false_insertions": 1,
+  "plain_text_after": "আদামি কাল আমার office একটি সবা আছে, দযা করে আমাকে প্রতিবেদনটি পাঠে দিন।"
+ },
+ "mr": {
+  "base_cer": 0.75,
+  "refined_cer": 0.03,
+  "en_words_base": 0,
+  "en_words_refined": 4,
+  "replaced": 4,
+  "refined": "उद्यामाजी meeting आहे, please project report पाठवा",
+  "plain_false_insertions": 3,
+  "plain_text_after": "उद्या माझी ओफिस madhe बैठक आहे, कुरुपया मला ahwal pathwa।"
+ },
+ "ml": {
+  "base_cer": 1.0,
+  "refined_cer": 1.0,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "ਨਾਲੇ ਎ਂਡੇ ਬਵਬੀਓਦ ਫੋਂਡੁ ਕਡਤਾਂਵਾਪ ਪ੍ਰੋਜੇਟ ਵਵਯਾਮੀ ਆਇਕੂ.",
+  "plain_false_insertions": 0,
+  "plain_text_after": "ਨਾਲੇ ਎ਨੀਕੀ ਓਫੀਸੀਲ ਉਰੀ ਯੋਗਮ ਉਣਦੁ ਦੇਵਾਈ ਎ਨੀਕੀ ਰੀਪੋਟ ਆਇਕੂ."
+ },
+ "gu": {
+  "base_cer": 0.76,
+  "refined_cer": 0.5,
+  "en_words_base": 0,
+  "en_words_refined": 3,
+  "replaced": 5,
+  "refined": "કાલે maari meeting છે please પ્રોજેક્ટ report moklo",
+  "plain_false_insertions": 8,
+  "plain_text_after": "આવતી kaale maare office bethak છે krupa kari મને ehwal moklo"
+ },
+ "ur": {
+  "base_cer": 0.68,
+  "refined_cer": 0.68,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "کل میری میٹنگ ہے پلیز ٹراجکٹر پہ اوٹ بھیج دے",
+  "plain_false_insertions": 0,
+  "plain_text_after": "کل میرا دفتر میں اجلاس ہے اس لئے برا کرم مجھے رپورٹ بھیج دے"
+ },
+ "ne": {
+  "base_cer": 0.81,
+  "refined_cer": 0.3,
+  "en_words_base": 0,
+  "en_words_refined": 3,
+  "replaced": 3,
+  "refined": "बोली मेरो मेटिंग्छ please project report पर ताउन वोस",
+  "plain_false_insertions": 0,
+  "plain_text_after": "बोली मेरो कार्यलय मा बैठक्छ, क्रिपया मलाई प्रतिबेदन पठाउनु होस।"
+ }
+}

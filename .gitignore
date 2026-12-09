@@ -1,0 +1,39 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+.venv/
+.venv-*/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend build
+dist/
+build/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.partial.json
+*.tmp
+
+# Model and dataset files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.parquet

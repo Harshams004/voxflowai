@@ -1,0 +1,90 @@
+{
+ "en": {
+  "cer_plain": 0.0,
+  "lid_ok": true,
+  "lid": "en",
+  "lid_prob": 0.96,
+  "rtf": 0.12,
+  "cer_mixed": null
+ },
+ "hi": {
+  "cer_plain": 0.3,
+  "lid_ok": true,
+  "lid": "hi",
+  "lid_prob": 1.0,
+  "rtf": 0.17,
+  "cer_mixed": 0.73
+ },
+ "kn": {
+  "cer_plain": 1.64,
+  "lid_ok": true,
+  "lid": "kn",
+  "lid_prob": 0.88,
+  "rtf": 0.51,
+  "cer_mixed": 2.84
+ },
+ "ta": {
+  "cer_plain": 0.04,
+  "lid_ok": true,
+  "lid": "ta",
+  "lid_prob": 0.99,
+  "rtf": 0.24,
+  "cer_mixed": 0.65
+ },
+ "te": {
+  "cer_plain": 1.93,
+  "lid_ok": true,
+  "lid": "te",
+  "lid_prob": 0.99,
+  "rtf": 0.77,
+  "cer_mixed": 1.59
+ },
+ "bn": {
+  "cer_plain": 1.49,
+  "lid_ok": true,
+  "lid": "bn",
+  "lid_prob": 0.95,
+  "rtf": 0.51,
+  "cer_mixed": 1.34
+ },
+ "mr": {
+  "cer_plain": 0.39,
+  "lid_ok": false,
+  "lid": "hi",
+  "lid_prob": 0.57,
+  "rtf": 0.25,
+  "cer_mixed": 0.81
+ },
+ "ml": {
+  "cer_plain": 1.4,
+  "lid_ok": false,
+  "lid": "ta",
+  "lid_prob": 0.84,
+  "rtf": 0.13,
+  "cer_mixed": 1.34
+ },
+ "gu": {
+  "cer_plain": 1.9,
+  "lid_ok": true,
+  "lid": "gu",
+  "lid_prob": 0.86,
+  "rtf": 0.52,
+  "cer_mixed": 1.62
+ },
+ "ur": {
+  "cer_plain": 0.12,
+  "lid_ok": false,
+  "lid": "hi",
+  "lid_prob": 0.73,
+  "rtf": 0.14,
+  "cer_mixed": 0.71
+ },
+ "ne": {
+  "cer_plain": 0.34,
+  "lid_ok": true,
+  "lid": "ne",
+  "lid_prob": 0.98,
+  "rtf": 0.25,
+  "cer_mixed": 0.86
+ }
+}

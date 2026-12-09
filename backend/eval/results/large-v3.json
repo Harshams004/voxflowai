@@ -1,0 +1,200 @@
+{
+ "en": {
+  "lid_plain": "en",
+  "lid_ok": true,
+  "lid_prob": 0.99,
+  "cer_plain": 0.0,
+  "hyp_plain": "Tomorrow I have a meeting in the office, so please send me the report.",
+  "rtf": 0.41
+ },
+ "hi": {
+  "lid_plain": "hi",
+  "lid_ok": true,
+  "lid_prob": 0.99,
+  "cer_plain": 0.03,
+  "hyp_plain": "कल मेरी ओफिस में बैठक है इसलिए कृपया मुझे रिपोर्ट भेज दीजिए",
+  "rtf": 0.63,
+  "mixed_noprompt": {
+   "cer": 0.7,
+   "en_words_latin": 0,
+   "hyp": "आज मेरी मीटिंग है, प्लीज प्रोजेक्ट की रिपोर्ट भेज दीजिए।"
+  },
+  "mixed_csprompt": {
+   "cer": 0.0,
+   "en_words_latin": 4,
+   "hyp": "आज मेरी meeting है, please project की report भेज दीजिए।"
+  },
+  "lid_mixed": "hi"
+ },
+ "kn": {
+  "lid_plain": "kn",
+  "lid_ok": true,
+  "lid_prob": 0.9,
+  "cer_plain": 0.09,
+  "hyp_plain": "ನಾಳೆ ನನಗೆ ಕಚ್ಚೇರಿಯಲ್ಲಿ ಸಭೇಯದೆ ದೇವಿಟ್ಟು ನನಗೆ ವರದಿಯನ್ನು ಕಳುಹಿಸಿ.",
+  "rtf": 1.1,
+  "mixed_noprompt": {
+   "cer": 0.84,
+   "en_words_latin": 0,
+   "hyp": "ನಾರ್ಲೆ ನಂದ ಮಿಟಿಂಗಿದೆ, ಪ್ಲಿಸ್ ಪ್ರೋಜಿಕ್ ರೆಪೋರ್ಟ್ ಕಲುಹಿಸಿ."
+  },
+  "mixed_csprompt": {
+   "cer": 0.11,
+   "en_words_latin": 4,
+   "hyp": "ನಲ್ಲಿ ನಂತರ meeting ಇದೆ, please project report ಕಳುಹಿಸು."
+  },
+  "lid_mixed": "en"
+ },
+ "ta": {
+  "lid_plain": "ta",
+  "lid_ok": true,
+  "lid_prob": 0.98,
+  "cer_plain": 0.02,
+  "hyp_plain": "நாளே எனக்கு அலவலகத்தில் கூட்டம் இருக்கிறது. தயவு செய்து எனக்கு அரிக்கையை அனுப்புங்கள்.",
+  "rtf": 0.72,
+  "mixed_noprompt": {
+   "cer": 0.57,
+   "en_words_latin": 0,
+   "hyp": "நாளை என்னுடிய மீட்டிங் இருக்கிறது, பிள்ளீஸ் பிரோஜெக்ட் ருபோட் அனுப்புங்கள்."
+  },
+  "mixed_csprompt": {
+   "cer": 0.0,
+   "en_words_latin": 4,
+   "hyp": "நாளை என்னுடிய meeting இருக்கிறது, please project report அனுப்புங்கள்."
+  },
+  "lid_mixed": "ta"
+ },
+ "te": {
+  "lid_plain": "te",
+  "lid_ok": true,
+  "lid_prob": 0.99,
+  "cer_plain": 0.07,
+  "hyp_plain": "రేపు నాకు ఆఫిస్ లో సమావేసం ఉంది దైచేసి నాకు నివేదిక పంపండి",
+  "rtf": 1.14,
+  "mixed_noprompt": {
+   "cer": 0.76,
+   "en_words_latin": 0,
+   "hyp": "రేపు నా మీటింగ్ ఉంది ప్లీస్ ప్రోజెక్ రెపోట్ పంపండి"
+  },
+  "mixed_csprompt": {
+   "cer": 0.0,
+   "en_words_latin": 4,
+   "hyp": "రేపు నా meeting ఉంది, please project report పంపండి."
+  },
+  "lid_mixed": "te"
+ },
+ "bn": {
+  "lid_plain": "bn",
+  "lid_ok": true,
+  "lid_prob": 0.74,
+  "cer_plain": 0.08,
+  "hyp_plain": "আদামি কাল আমার অফিসে একটি সবা আছে, দযা করে আমাকে প্রতিবেদনটি পাঠে দিন।",
+  "rtf": 1.07,
+  "mixed_noprompt": {
+   "cer": 0.68,
+   "en_words_latin": 0,
+   "hyp": "আগামিকান আমার মিডিংগ আছে প্লিস প্রজিক্ট রপ্যে দিন"
+  },
+  "mixed_csprompt": {
+   "cer": 0.05,
+   "en_words_latin": 4,
+   "hyp": "আগামি কান আমার meeting আছে, please project report পাঠে দিন।"
+  },
+  "lid_mixed": "bn"
+ },
+ "mr": {
+  "lid_plain": "hi",
+  "lid_ok": false,
+  "lid_prob": 0.92,
+  "cer_plain": 0.11,
+  "hyp_plain": "उद्या माझी ओफिस मधे बैठक आहे, कुरूपया मला अहवाल पाठवा।",
+  "rtf": 0.71,
+  "mixed_noprompt": {
+   "cer": 0.75,
+   "en_words_latin": 0,
+   "hyp": "उद्यामाजी मीटीन आहे, प्लीज प्रोजेक् रिपोर्ट पाठवा"
+  },
+  "mixed_csprompt": {
+   "cer": 0.03,
+   "en_words_latin": 4,
+   "hyp": "उद्यामाजी meeting आहे, please project report पाठवा."
+  },
+  "lid_mixed": "hi"
+ },
+ "ml": {
+  "lid_plain": "ml",
+  "lid_ok": true,
+  "lid_prob": 0.88,
+  "cer_plain": 1.0,
+  "hyp_plain": "ਨਾਲੇ ਎ਨੀਕੀ ਓਫੀਸੀਲ ਉਰੀ ਯੋਗਮ ਉਣਦੁ ਦੇਵਾਈ ਎ਨੀਕੀ ਰੀਪੋਟ ਆਇਕੂ.",
+  "rtf": 1.12,
+  "mixed_noprompt": {
+   "cer": 1.0,
+   "en_words_latin": 0,
+   "hyp": "ਨਾਲੇ ਎ਂਡੇ ਬਵਭੀਰੁਦੁ ਫੋਂਡੁ ਕਡਤਾਵਪ ਪ੍ਰੋਜੇਟ ਵਵਯਮੀ ਆਇਕੂ."
+  },
+  "mixed_csprompt": {
+   "cer": 0.84,
+   "en_words_latin": 0,
+   "hyp": "നാലേ എണ്ട് ബവപ്യുദ്ഭോണ്ട് കഡത്താവ്പ് പ്രുജക്ട് വവയാമ്യെ ആയ്കൂ."
+  },
+  "lid_mixed": "ml"
+ },
+ "gu": {
+  "lid_plain": "hi",
+  "lid_ok": false,
+  "lid_prob": 0.57,
+  "cer_plain": 0.07,
+  "hyp_plain": "આવતી કાલે મારે ઓફિસમાં બેઠક છે ક્રૂપા કરીને મને એહવાલ મોકલો",
+  "rtf": 1.22,
+  "mixed_noprompt": {
+   "cer": 0.76,
+   "en_words_latin": 0,
+   "hyp": "કાલે મારી મીટિંગ છે પ્લીસ પ્રોજેક્ટ રીપોટ મોકલો"
+  },
+  "mixed_csprompt": {
+   "cer": 0.0,
+   "en_words_latin": 4,
+   "hyp": "કાલે મારી meeting છે, please project report મોકલો."
+  },
+  "lid_mixed": "hi"
+ },
+ "ur": {
+  "lid_plain": "hi",
+  "lid_ok": false,
+  "lid_prob": 0.51,
+  "cer_plain": 0.08,
+  "hyp_plain": "کل میرا دفتر میں اجلاس ہے اس لئے برا کرم مجھے رپورٹ بھیج دے",
+  "rtf": 0.5,
+  "mixed_noprompt": {
+   "cer": 0.68,
+   "en_words_latin": 0,
+   "hyp": "کل میری میٹنگ ہے پلیز ٹراجکٹ ریپے اوٹ بھیج دے"
+  },
+  "mixed_csprompt": {
+   "cer": 0.05,
+   "en_words_latin": 4,
+   "hyp": "کل میری meeting ہے، please project report بھیج دے۔"
+  },
+  "lid_mixed": "hi"
+ },
+ "ne": {
+  "lid_plain": "ne",
+  "lid_ok": true,
+  "lid_prob": 0.85,
+  "cer_plain": 0.09,
+  "hyp_plain": "बोली मेरो कार्यलय मा बैठक्छ, क्रिपया मलाई प्रतिबेदन पठाउनु होस।",
+  "rtf": 0.78,
+  "mixed_noprompt": {
+   "cer": 0.81,
+   "en_words_latin": 0,
+   "hyp": "बोली मेरो मेटिंग्छ प्लेस प्रोजेक्ट रिपोर्ट पर ताउन वोस।"
+  },
+  "mixed_csprompt": {
+   "cer": 0.81,
+   "en_words_latin": 0,
+   "hyp": "बोली मेरो मेटिंग छ, प्लेस प्रोजेक्ट रिपोर्ट पठाउँछ।"
+  },
+  "lid_mixed": "ne"
+ }
+}

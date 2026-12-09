@@ -1,0 +1,90 @@
+{
+ "en": {
+  "cer_plain": 0.0,
+  "lid_ok": true,
+  "lid": "en",
+  "lid_prob": 0.99,
+  "rtf": 0.41,
+  "cer_mixed": null
+ },
+ "hi": {
+  "cer_plain": 0.03,
+  "lid_ok": true,
+  "lid": "hi",
+  "lid_prob": 0.99,
+  "rtf": 0.63,
+  "cer_mixed": 0.7
+ },
+ "kn": {
+  "cer_plain": 0.09,
+  "lid_ok": true,
+  "lid": "kn",
+  "lid_prob": 0.9,
+  "rtf": 1.1,
+  "cer_mixed": 0.84
+ },
+ "ta": {
+  "cer_plain": 0.02,
+  "lid_ok": true,
+  "lid": "ta",
+  "lid_prob": 0.98,
+  "rtf": 0.72,
+  "cer_mixed": 0.57
+ },
+ "te": {
+  "cer_plain": 0.07,
+  "lid_ok": true,
+  "lid": "te",
+  "lid_prob": 0.99,
+  "rtf": 1.14,
+  "cer_mixed": 0.76
+ },
+ "bn": {
+  "cer_plain": 0.08,
+  "lid_ok": true,
+  "lid": "bn",
+  "lid_prob": 0.74,
+  "rtf": 1.07,
+  "cer_mixed": 0.68
+ },
+ "mr": {
+  "cer_plain": 0.11,
+  "lid_ok": false,
+  "lid": "hi",
+  "lid_prob": 0.92,
+  "rtf": 0.71,
+  "cer_mixed": 0.75
+ },
+ "ml": {
+  "cer_plain": 1.0,
+  "lid_ok": true,
+  "lid": "ml",
+  "lid_prob": 0.88,
+  "rtf": 1.12,
+  "cer_mixed": 1.0
+ },
+ "gu": {
+  "cer_plain": 0.07,
+  "lid_ok": false,
+  "lid": "hi",
+  "lid_prob": 0.57,
+  "rtf": 1.22,
+  "cer_mixed": 0.76
+ },
+ "ur": {
+  "cer_plain": 0.08,
+  "lid_ok": false,
+  "lid": "hi",
+  "lid_prob": 0.51,
+  "rtf": 0.5,
+  "cer_mixed": 0.68
+ },
+ "ne": {
+  "cer_plain": 0.09,
+  "lid_ok": true,
+  "lid": "ne",
+  "lid_prob": 0.85,
+  "rtf": 0.78,
+  "cer_mixed": 0.81
+ }
+}

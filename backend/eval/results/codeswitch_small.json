@@ -1,0 +1,102 @@
+{
+ "hi": {
+  "base_cer": 0.73,
+  "refined_cer": 0.22,
+  "en_words_base": 0,
+  "en_words_refined": 3,
+  "replaced": 3,
+  "refined": "आज मेरी meeting है, please प्रोजक्त की report भीज दीजे.",
+  "plain_false_insertions": 1,
+  "plain_text_after": "कल मेरी अफिस में बैर्ठख है. इसलिये क्रिप्या मुझे report बहेज दीजिये."
+ },
+ "kn": {
+  "base_cer": 1.0,
+  "refined_cer": 1.0,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "",
+  "plain_false_insertions": 0,
+  "plain_text_after": ""
+ },
+ "ta": {
+  "base_cer": 0.65,
+  "refined_cer": 0.65,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "நானை என்னுடைய மீட்டிங்கிருக்கிறது, திருப்பு ருப்புங்கள்",
+  "plain_false_insertions": 0,
+  "plain_text_after": "நாலை எனக்கு அலவலதத்தில் கோட்டம் இருக்கிறது, தயவு செய்து எனக்கு அறிக்கையே அனுப்பங்கள்."
+ },
+ "te": {
+  "base_cer": 1.0,
+  "refined_cer": 1.0,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "",
+  "plain_false_insertions": 0,
+  "plain_text_after": ""
+ },
+ "bn": {
+  "base_cer": 1.0,
+  "refined_cer": 1.0,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "",
+  "plain_false_insertions": 0,
+  "plain_text_after": ""
+ },
+ "mr": {
+  "base_cer": 0.81,
+  "refined_cer": 0.47,
+  "en_words_base": 0,
+  "en_words_refined": 2,
+  "replaced": 2,
+  "refined": "उद्या माजी मीटी ना हे, please प्रोजेक report पाथवा",
+  "plain_false_insertions": 0,
+  "plain_text_after": "उद्या माजी अफिस मदे बइप्ष्खा है, क्रुप्या मला आह्वाल पाथवा"
+ },
+ "ml": {
+  "base_cer": 1.0,
+  "refined_cer": 1.0,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "",
+  "plain_false_insertions": 0,
+  "plain_text_after": "Nalai eniki ofisil ur yogam unda, Devaay eniki reporta aiku."
+ },
+ "gu": {
+  "base_cer": 1.0,
+  "refined_cer": 1.0,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "",
+  "plain_false_insertions": 0,
+  "plain_text_after": ""
+ },
+ "ur": {
+  "base_cer": 0.71,
+  "refined_cer": 0.71,
+  "en_words_base": 0,
+  "en_words_refined": 0,
+  "replaced": 0,
+  "refined": "کل میری میٹنگ ہے پیس تاجکٹری پہوٹ بھیز دے",
+  "plain_false_insertions": 0,
+  "plain_text_after": "کل میرا دفتر میں ازلاس ہے اس لئے برا کر مجھے رپورٹ بھیجدے"
+ },
+ "ne": {
+  "base_cer": 0.86,
+  "refined_cer": 0.73,
+  "en_words_base": 0,
+  "en_words_refined": 1,
+  "replaced": 1,
+  "refined": "बोली मेरो मेटेंटेंचा प्लेज्ट report प्रट्बा ताँनोवोस",
+  "plain_false_insertions": 0,
+  "plain_text_after": "बोली मेरो कारेला यह मां बई तोक्छा क्यी पाया मले प्रतिभेदन पठाँनूँँस"
+ }
+}

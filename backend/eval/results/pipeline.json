@@ -1,0 +1,279 @@
+{
+ "en": {
+  "expected": "en",
+  "detected": [
+   "en"
+  ],
+  "uncertain": false,
+  "cer": 0.0,
+  "text": "Tomorrow I have a meeting in the office, so please send me the report."
+ },
+ "hi": {
+  "expected": "hi",
+  "detected": [
+   "hi",
+   "en"
+  ],
+  "uncertain": false,
+  "cer": 0.23,
+  "text": "कल मेरी ओफिस में बैठक है इसलिए कृपया मुझे report भेज दीजिए",
+  "mixed_detected": [
+   "hi",
+   "en"
+  ],
+  "mixed_flag": true,
+  "mixed_text": "आज मेरी meeting है, please प्रोजेक्ट की report भेज दीजिये।",
+  "mixed_cer": 0.22
+ },
+ "kn": {
+  "expected": "kn",
+  "detected": [
+   "kn"
+  ],
+  "uncertain": false,
+  "cer": 0.09,
+  "text": "ನಾಳೆ ನನಗೆ ಕಚ್ಚೇರಿಯಲ್ಲಿ ಸಭೇಯದೆ ದೇವಿಟ್ಟು ನನಗೆ ವರದಿಯನ್ನು ಕಳುಹಿಸಿ.",
+  "mixed_detected": [],
+  "mixed_flag": false,
+  "mixed_text": "Narley, in the meeting today, please project report go easy.",
+  "mixed_cer": 0.59
+ },
+ "ta": {
+  "expected": "ta",
+  "detected": [
+   "ta"
+  ],
+  "uncertain": false,
+  "cer": 0.04,
+  "text": "நாலை எனக்கு அலவலதத்தில் கோட்டம் இருக்கிறது, தயவு செய்து எனக்கு அறிக்கையை அனுப்பங்கள்.",
+  "mixed_detected": [
+   "ta"
+  ],
+  "mixed_flag": false,
+  "mixed_text": "நானை என்னுடைய மீட்டிங்கிருக்கிறது, திருப்பு ருப்புங்கள்",
+  "mixed_cer": 0.65
+ },
+ "te": {
+  "expected": "te",
+  "detected": [
+   "te",
+   "en"
+  ],
+  "uncertain": false,
+  "cer": 0.3,
+  "text": "రేపు నాకు office లో సమావేసం ఉంది దైచేసి నాకు నివేదిక పంపండి",
+  "mixed_detected": [
+   "te",
+   "en"
+  ],
+  "mixed_flag": true,
+  "mixed_text": "రేపు నా meeting ఉంది please project report పంపండి",
+  "mixed_cer": 0.0
+ },
+ "bn": {
+  "expected": "bn",
+  "detected": [
+   "bn",
+   "en"
+  ],
+  "uncertain": false,
+  "cer": 0.24,
+  "text": "আদামি কাল আমার office একটি সবা আছে, দযা করে আমাকে প্রতিবেদনটি পাঠে দিন।",
+  "mixed_detected": [],
+  "mixed_flag": false,
+  "mixed_text": "আগামিকান আমার meeting আছে please project report পাঠে দিন।",
+  "mixed_cer": 0.05
+ },
+ "mr": {
+  "expected": "mr",
+  "detected": [
+   "hi",
+   "en"
+  ],
+  "uncertain": false,
+  "cer": 0.64,
+  "text": "उद्या माझी ओफिस madhe बैठक आहे, कुरुपया मला ahwal pathwa।",
+  "mixed_detected": [
+   "hi",
+   "en"
+  ],
+  "mixed_flag": true,
+  "mixed_text": "उद्यामाजी meeting आहे, please project report पाठवा",
+  "mixed_cer": 0.03
+ },
+ "ml": {
+  "expected": "ml",
+  "detected": [
+   "ml"
+  ],
+  "uncertain": false,
+  "cer": 1.0,
+  "text": "ਨਾਲੇ ਎ਨੀਕੀ ਓਫੀਸੀਲ ਉਰੀ ਯੋਗਮ ਉਣਦੁ ਦੇਵਾਈ ਎ਨੀਕੀ ਰੀਪੋਟ ਆਇਕੂ.",
+  "mixed_detected": [
+   "ml"
+  ],
+  "mixed_flag": false,
+  "mixed_text": "ਨਾਲੇ ਎ਂਡੇ ਬਵਬੀਓਦ ਫੋਂਡੁ ਕਡਤਾਂਵਾਪ ਪ੍ਰੋਜੇਟ ਵਵਯਾਮੀ ਆਇਕੂ.",
+  "mixed_cer": 1.0
+ },
+ "gu": {
+  "expected": "gu",
+  "detected": [
+   "hi",
+   "en"
+  ],
+  "uncertain": false,
+  "cer": 1.66,
+  "text": "आवती kaale maare office मां bethak छे, krupa kari मने ehwal moklo।",
+  "mixed_detected": [
+   "hi",
+   "en"
+  ],
+  "mixed_flag": true,
+  "mixed_text": "काले maari meeting छे, please प्रोजेक्ट report moklo",
+  "mixed_cer": 0.59
+ },
+ "ur": {
+  "expected": "ur",
+  "detected": [
+   "ur"
+  ],
+  "uncertain": false,
+  "cer": 0.12,
+  "text": "کل میرا دفتر میں ازلاس ہے اس لئے برا کر مجھے رپورٹ بھیجدے",
+  "mixed_detected": [
+   "hi",
+   "en"
+  ],
+  "mixed_flag": true,
+  "mixed_text": "कल मेरी meeting है, please टाजेक्ट रिपे और भेज दे।",
+  "mixed_cer": 0.68
+ },
+ "ne": {
+  "expected": "ne",
+  "detected": [
+   "ne"
+  ],
+  "uncertain": false,
+  "cer": 0.09,
+  "text": "बोली मेरो कार्यलय मा बैठक्छ, क्रिपया मलाई प्रतिबेदन पठाउनु होस।",
+  "mixed_detected": [],
+  "mixed_flag": false,
+  "mixed_text": "Bully Meadow Meeting Sir, please project report for Town Wars.",
+  "mixed_cer": 0.68
+ },
+ "switch_kn_en_kn": {
+  "seq": [
+   [
+    "kn",
+    false
+   ],
+   [
+    "en",
+    false
+   ],
+   [
+    "kn",
+    false
+   ]
+  ],
+  "summary": {
+   "languages": [
+    {
+     "language": "kn",
+     "seconds": 8.0,
+     "segments": 2,
+     "source": "audio"
+    },
+    {
+     "language": "en",
+     "seconds": 4.1,
+     "segments": 1,
+     "source": "audio"
+    }
+   ],
+   "mixed": true,
+   "switches": 2,
+   "uncertain": false,
+   "segments": 3
+  },
+  "text": "ನಾಳೆ ನನಗೆ ಕಚ್ಚೇರಿಯಲ್ಲಿ ಸಭೇಯದೆ ದೇವಿಟ್ಟು ನನಗೆ ವರದಿಯನ್ನು ಕಳುಹಿಸಿ. Tomorrow I have a meeting in the office, so please send me the report. ನಾಳೆ ನನಗೆ ಕಚ್ಚೇರಿಯಲ್ಲಿತ್ಸಭೇಯದೆ ದೇವಿಟ್ಟು ನನಗೆ ವರದಿಯನ್ನು ಕಳುಹಿಸಿ."
+ },
+ "switch_hi_en_hi": {
+  "seq": [
+   [
+    "hi",
+    false
+   ],
+   [
+    "en",
+    false
+   ],
+   [
+    "hi",
+    false
+   ]
+  ],
+  "summary": {
+   "languages": [
+    {
+     "language": "hi",
+     "seconds": 9.0,
+     "segments": 2,
+     "source": "audio"
+    },
+    {
+     "language": "en",
+     "seconds": 4.0,
+     "segments": 1,
+     "source": "audio"
+    }
+   ],
+   "mixed": true,
+   "switches": 2,
+   "uncertain": false,
+   "segments": 3
+  },
+  "text": "कल मेरी ओफिस में बैठक है इसलिए कृपया मुझे report भेज दीजिए Tomorrow I have a meeting in the office, so please send me the report. कल मेरी ओफिस में बैठक है इसलिए कृपया मुझे report भेज दीजिए"
+ },
+ "switch_ta_te": {
+  "seq": [
+   [
+    "ta",
+    false
+   ],
+   [
+    "te",
+    false
+   ]
+  ],
+  "summary": {
+   "languages": [
+    {
+     "language": "ta",
+     "seconds": 5.2,
+     "segments": 1,
+     "source": "audio"
+    },
+    {
+     "language": "te",
+     "seconds": 4.4,
+     "segments": 1,
+     "source": "audio"
+    },
+    {
+     "language": "en",
+     "seconds": null,
+     "segments": 0,
+     "source": "text",
+     "english_words": 1
+    }
+   ],
+   "mixed": true,
+   "switches": 1,
+   "uncertain": false,
+   "segments": 2
+  },
+  "text": "நாலை எனக்கு அலவலதத்தில் கோட்டம் இருக்கிறது, தயவு செய்து எனக்கு அறிக்கையை அனுப்பங்கள். రేపు నాకు office లో సమావేసం ఉంది దైచేసి నాకు నివేదిక పంపండి"
+ }
+}
