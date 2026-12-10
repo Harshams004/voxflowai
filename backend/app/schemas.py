@@ -24,10 +24,16 @@ class TranscriptionCreate(BaseModel):
 
 class TranscriptionUpdate(BaseModel):
     title: str | None = Field(default=None, min_length=1, max_length=255)
-    content: str | None = Field(default=None, max_length=MAX_CONTENT)
-    language: str | None = Field(default=None, max_length=64)
 
-
+@field_validator("title")
+@classmethod
+def _strip_update_title(cls, v: str | None) -> str | None:
+    if v is None:
+        return v
+    v = v.strip()
+    if not v:
+        raise ValueError("title must not be blank")
+    return v
 class TranscriptionOut(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
