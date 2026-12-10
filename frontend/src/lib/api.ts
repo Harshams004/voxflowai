@@ -1,6 +1,6 @@
 import axios from "axios";
 
-export const API_URL: string = import.meta.env.VITE_API_URL ?? "http://localhost:8000";
+export const API_URL: string = (import.meta.env.VITE_API_URL ?? "http://localhost:8000").replace(/\/+$/, "");
 export const WS_URL = API_URL.replace(/^http/, "ws") + "/ws/transcribe";
 
 export const http = axios.create({ baseURL: API_URL, timeout: 15000 });
