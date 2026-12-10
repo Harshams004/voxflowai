@@ -33,9 +33,11 @@ def list_transcriptions(
 
 
 # Declared before /{id} so "search" is not parsed as a UUID.
+
 @router.get("/search", response_model=schemas.TranscriptionPage)
 def search_transcriptions(
     q: str = Query(..., min_length=1, max_length=200),
+    language: Optional[str] = Query(None, max_length=16),
     date_from: Optional[date] = None,
     date_to: Optional[date] = None,
     sort: Literal["newest", "oldest"] = "newest",
@@ -43,7 +45,8 @@ def search_transcriptions(
     page_size: int = Query(20, ge=1, le=100),
     db: Session = Depends(get_db),
 ):
-    return _list(db, q, date_from, date_to, sort, page, page_size)
+    return _list(db, q, date_from, date_to, sort, page, page_size, language)
+
 
 
 @router.post("", response_model=schemas.TranscriptionOut, status_code=201)
